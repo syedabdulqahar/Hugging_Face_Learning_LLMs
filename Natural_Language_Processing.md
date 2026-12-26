@@ -25,6 +25,10 @@
 
 ```
 
+<b> Question ! :</b> What type of specialized models were used before LLMs for NLP <br>
+
+- Word2Vec (2013) and GloVe (2014): Learned dense vector representations of words, capturing semantic similarity. These are often considered a bridge to modern deep learning.
+
 # Why is Language Processing is Challenging
 
 - Computer process information differently than humans
