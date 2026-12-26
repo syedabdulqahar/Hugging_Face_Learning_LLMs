@@ -61,3 +61,8 @@ is applied in real world scenarios
 - computational resources : Require significant resources
 
 # Paradigm Shift in LLM
+
+Main Shift : <b> Moved specialized models to a single large model </b>
+
+- This Shift has made sophisticated language processing more accessible
+- But it has also introduced new challenges in efficiency, ethics, and deployment
