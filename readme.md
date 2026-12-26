@@ -30,3 +30,34 @@
 - Computer process information differently than humans
 - language is complex, it might have ambiguity and nuances like sarcasm
 - Requires careful text representation for models to learn effectively
+
+# Common NLP Tasks
+
+NLP has common multiple tasks that helps machine to generate and understand language
+
+- classifying sentences : Sentiment analysis, spam detection
+- Classifying words : Part-of-Speech tagging, named entity recognition
+- Generating text : Auto-Completion, translation, summarization
+- Extracting Answers : Questions answering based on context
+
+classifying the whole sentences
+Identifying the grammatical structure of words are building blocks of NLP
+
+whereas text generation, translation and question answering are few examples of how NLP
+is applied in real world scenarios
+
+# Characteristics of LLMs
+
+- Scale : Millions to hundred of billions of parameters through which they can perform large variety of tasks without needing task specific training
+- Incontext Learning : they can learnt from the examples in the prompt
+- Emergent Abilities : they can demonstrate emergent abilities that weren't explicitly programmed
+
+# Limitation of LLMs
+
+- Hallucination : Generate incorrect content confidently
+- Lack of True Understanding : Operate on statistical patterns not true comprehension
+- Bias : Reproduce Biases from training data
+- Context Windows : although it is improving but model can only remember limited text very long conversation can lead to blurry assumptions by the model
+- computational resources : Require significant resources
+
+# Paradigm Shift in LLM
