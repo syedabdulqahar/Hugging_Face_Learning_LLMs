@@ -24,3 +24,10 @@
 
 
 ```
+
+# Why is Language Processing is Challenging
+
+<li>
+<ol> Computer process information differently than humans
+<ol> 
+</li>
